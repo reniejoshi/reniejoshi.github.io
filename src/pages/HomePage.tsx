@@ -28,11 +28,11 @@ function HomePage() {
 
     const experienceAnnotation = annotate(experienceRef.current, {
       type: 'highlight',
-      color: '#eab308',
+      color: '#fff120',
     })
     const projectsAnnotation = annotate(projectsRef.current, {
       type: 'highlight',
-      color: '#eab308',
+      color: '#fff120',
     })
 
     const annotations = new Map<Element, RoughAnnotation>([
