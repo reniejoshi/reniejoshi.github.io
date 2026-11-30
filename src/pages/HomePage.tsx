@@ -93,7 +93,7 @@ function HomePage() {
 
         <div className="experience-container container">
           <div className="experience-card">
-            <h3>FIRST Robotics Competition — Team 2046 Bear Metal</h3>
+            <h3>FIRST Robotics Competition — Bear Metal 2046</h3>
             <p className="experience-role">
               Programming Lead · Backup Drive Coach
             </p>
