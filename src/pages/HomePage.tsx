@@ -77,8 +77,8 @@ function HomePage() {
           <p className="tagline">
             I'm currently learning robotics programming in Java with Bear Metal
             2046 and leading internal web dev projects. This portfolio documents
-            projects I've coded and collaborated on — from FRC robots to team
-            website redesigns.
+            projects I've coded and collaborated on — from FRC robots to a ray
+            tracer.
           </p>
         </div>
       </section>
