@@ -17,6 +17,7 @@ import './HomePage.css'
 
 import { useEffect, useRef } from 'react'
 import { VscGithub } from 'react-icons/vsc'
+import type { RoughAnnotation } from 'rough-notation/lib/model'
 
 function HomePage() {
   const experienceRef = useRef<HTMLHeadingElement>(null)
@@ -24,6 +25,7 @@ function HomePage() {
 
   useEffect(() => {
     if (!experienceRef.current || !projectsRef.current) return
+
     const experienceAnnotation = annotate(experienceRef.current, {
       type: 'highlight',
       color: '#eab308',
@@ -33,10 +35,31 @@ function HomePage() {
       color: '#eab308',
     })
 
-    experienceAnnotation.show()
-    projectsAnnotation.show()
+    const annotations = new Map<Element, RoughAnnotation>([
+      [experienceRef.current, experienceAnnotation],
+      [projectsRef.current, projectsAnnotation],
+    ])
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            annotations.get(entry.target)?.show()
+            observer.unobserve(entry.target)
+          }
+        })
+      },
+      {
+        threshold: 0.5,
+        rootMargin: '0px 0px -60px 0px',
+      }
+    )
+
+    observer.observe(experienceRef.current)
+    observer.observe(projectsRef.current)
 
     return () => {
+      observer.disconnect()
       experienceAnnotation.remove()
       projectsAnnotation.remove()
     }
