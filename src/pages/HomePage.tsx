@@ -83,7 +83,7 @@ function HomePage() {
         </div>
       </section>
 
-      <section className="section experience-section">
+      <section className="section">
         <div className="header">
           <h2 className="title" ref={experienceRef}>
             EXPERIENCE
