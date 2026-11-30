@@ -1,8 +1,9 @@
+import { annotate } from 'rough-notation'
 import Footer from '../components/Footer'
 
 import arduinoCarImg from '../assets/projects/arduino-car.png'
-import bearchivesImg from '../assets/projects/bearchives.png'
 import bearMetalDocsImg from '../assets/projects/bear-metal-docs.png'
+import bearchivesImg from '../assets/projects/bearchives.png'
 import frcsoftwareOrgImg from '../assets/projects/frcsoftware-org.png'
 import jeopardyGameImg from '../assets/projects/jeopardy-game.png'
 import moSim2046Img from '../assets/projects/mo-sim-2046.png'
@@ -14,9 +15,33 @@ import typingGameImg from '../assets/projects/typing-game.png'
 import heroImg from '../assets/hero.webp'
 import './HomePage.css'
 
+import { useEffect, useRef } from 'react'
 import { VscGithub } from 'react-icons/vsc'
 
 function HomePage() {
+  const experienceRef = useRef<HTMLHeadingElement>(null)
+  const projectsRef = useRef<HTMLHeadingElement>(null)
+
+  useEffect(() => {
+    if (!experienceRef.current || !projectsRef.current) return
+    const experienceAnnotation = annotate(experienceRef.current, {
+      type: 'highlight',
+      color: '#eab308',
+    })
+    const projectsAnnotation = annotate(projectsRef.current, {
+      type: 'highlight',
+      color: '#eab308',
+    })
+
+    experienceAnnotation.show()
+    projectsAnnotation.show()
+
+    return () => {
+      experienceAnnotation.remove()
+      projectsAnnotation.remove()
+    }
+  }, [])
+
   return (
     <div className="page">
       <section id="hero">
@@ -37,8 +62,7 @@ function HomePage() {
 
       <section className="section experience-section">
         <div className="header">
-          <h2 className="title">
-            <span className="title-accent-bar" />
+          <h2 className="title" ref={experienceRef}>
             EXPERIENCE
           </h2>
           <p className="subtitle">Work and activities I've been involved in.</p>
@@ -93,8 +117,7 @@ function HomePage() {
 
       <section className="section">
         <div className="header">
-          <h2 className="title">
-            <span className="title-accent-bar" />
+          <h2 className="title" ref={projectsRef}>
             PROJECTS
           </h2>
           <p className="subtitle">My coding journey, year by year.</p>
