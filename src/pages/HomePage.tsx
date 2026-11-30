@@ -12,7 +12,7 @@ import robot2026Img from '../assets/projects/robot-2026.png'
 import snakeGameImg from '../assets/projects/snake-game.png'
 import typingGameImg from '../assets/projects/typing-game.png'
 
-import heroImg from '../assets/hero.webp'
+import heroImg from '../assets/hero.jpg'
 import './HomePage.css'
 
 import { useEffect, useRef } from 'react'
