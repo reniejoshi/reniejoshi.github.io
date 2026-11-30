@@ -241,7 +241,7 @@ function HomePage() {
 
               <div className="timeline-card-info-box">
                 <h3>Bearchives</h3>
-                <p>Offseason team website design.</p>
+                <p>Offseason team website redesign.</p>
               </div>
 
               <div className="timeline-card-actions-box">
