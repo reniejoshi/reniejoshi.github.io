@@ -9,7 +9,6 @@
     - Add description to paragraph
 - Improve projects content
     - Research alternative layouts
-    - Maybe remove stark yellow box-shadow transition
 
 ## Quality of Life
 - Rename classes e.g. 'btn'
