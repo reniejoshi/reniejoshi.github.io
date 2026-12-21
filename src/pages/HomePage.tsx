@@ -7,6 +7,8 @@ import './HomePage.css'
 import { useEffect, useRef } from 'react'
 import type { RoughAnnotation } from 'rough-notation/lib/model'
 
+import { FaArrowRightLong } from 'react-icons/fa6'
+
 function HomePage() {
   const experienceRef = useRef<HTMLHeadingElement>(null)
   const projectsRef = useRef<HTMLHeadingElement>(null)
@@ -88,6 +90,18 @@ function HomePage() {
           <h2 className="title" ref={projectsRef} id="projects">
             Projects 🤔
           </h2>
+        </div>
+
+        <div className="project-cards-container">
+          <div className="project-card">
+            Project!
+            <div className="view-code-container">
+              <p>View code</p>
+              <FaArrowRightLong />
+            </div>
+          </div>
+          <div className="project-card">Another project!!</div>
+          <div className="project-card">A third project!!!</div>
         </div>
       </section>
 
