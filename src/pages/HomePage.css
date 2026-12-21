@@ -320,7 +320,6 @@
   overflow: hidden;
   white-space: nowrap;
   animation: typing 1s steps(10);
-  font-size: 2em;
 }
 
 @keyframes typing {
@@ -329,6 +328,6 @@
   }
 
   to {
-    width: 10ch;
+    width: 15ch;
   }
 }
