@@ -4,8 +4,7 @@
 - Top nav bar does not have scroll functionality
 
 ## Features
-- Improve projects content
-    - Research alternative layouts
+- Add fade in up transition to profile buttons
 
 ## Quality of Life
 - Rename classes e.g. 'btn'
