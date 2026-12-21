@@ -9,7 +9,6 @@
     - Add description to paragraph
 - Improve section UI
 - Improve projects content
-    - Remove timeline
     - Research alternative layouts
 
 ## Quality of Life
