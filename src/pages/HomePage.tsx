@@ -115,12 +115,11 @@ function HomePage() {
         </div>
         <div className="profile">
           <h1 className="profile-text text-lg">
-            Hey, I'm
+            Hey, I'm&nbsp;
             <span className="profile-name" ref={nameRef}>
-              {' '}
               Renie
-            </span>{' '}
-            👋
+            </span>
+            &nbsp;👋
           </h1>
           <p className="profile-text text-xl">
             Robotics Software Lead — FRC 2046
