@@ -91,7 +91,9 @@ function HomePage() {
         </div>
         <div className="profile">
           <h1 className="profile-text text-lg">Hey, I'm Renie 👋</h1>
-          <p className="profile-text text-xl">Programmer</p>
+          <p className="profile-text text-xl">
+            Robotics Software Lead — FRC 2046
+          </p>
         </div>
       </section>
 
