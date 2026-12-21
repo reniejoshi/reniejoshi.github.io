@@ -2,11 +2,8 @@
 
 ## Bugs
 - Top nav bar does not have scroll functionality
-- Hero content is not centered
 
 ## Features
-- Improve hero content
-    - Add description to paragraph
 - Improve projects content
     - Research alternative layouts
 

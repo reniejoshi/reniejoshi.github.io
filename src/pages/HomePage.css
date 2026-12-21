@@ -30,10 +30,13 @@
 
 .profile {
   text-align: left;
-  max-width: 400px;
+  width: 400px;
   flex-shrink: 0;
-  width: 100px;
   height: fit-content;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 10px;
 
   @media (max-width: 1024px) {
     text-align: center;
