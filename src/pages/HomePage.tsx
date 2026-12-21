@@ -60,7 +60,7 @@ function HomePage() {
           <img src={heroImg} className="image" alt="Comp programming at DCMP" />
         </div>
         <div className="profile">
-          <h1 className="profile-text text-lg">Hi, I'm Renie Joshi</h1>
+          <h1 className="profile-text text-lg">Hey, I'm Renie 👋</h1>
           <p className="profile-text text-xl">Programmer</p>
         </div>
       </section>
