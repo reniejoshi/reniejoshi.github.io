@@ -47,6 +47,6 @@
   transform: translateX(10px);
 }
 
-.project-card:hover .view-code-container svg {
+.project-card .view-code-container svg {
   transition: transform 0.2s ease;
 }
