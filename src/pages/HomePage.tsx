@@ -72,7 +72,6 @@ function HomePage() {
           <img src={heroImg} className="base" alt="Comp programming at DCMP" />
         </div>
         <div className="profile">
-          <span className="eyebrow">Developer Portfolio</span>
           <h1>Renie Joshi</h1>
           <p className="tagline">
             I'm currently learning robotics programming in Java with Bear Metal
