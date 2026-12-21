@@ -16,13 +16,15 @@
   border: 1px solid #2c2e33;
   border-radius: 12px;
   transition: box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
 }
 
 .project-card h1 {
   color: #ffffff;
 }
 
-.project-card :not(h3) {
+.project-card > :not(h3, .view-code-container) {
   color: #a1a1aa;
 }
 
@@ -31,7 +33,20 @@
 }
 
 .view-code-container {
-  color: black;
-  display: flex;
-  flex-direction: row;
+  margin-top: auto;
+  margin-left: 20px;
+  margin-bottom: 30px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.project-card:hover .view-code-container svg {
+  transform: translateX(10px);
+}
+
+.project-card:hover .view-code-container svg {
+  transition: transform 0.2s ease;
 }
