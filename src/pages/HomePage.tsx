@@ -77,7 +77,13 @@ function HomePage() {
     <div className="page">
       <section id="hero">
         <div className="hero">
-          <img src={heroImg} className="image" alt="Comp programming at DCMP" />
+          <img
+            src={heroImg}
+            className="image"
+            alt="Comp programming at DCMP"
+            draggable={false}
+            onContextMenu={(event) => event.preventDefault()}
+          />
         </div>
         <div className="profile">
           <h1 className="profile-text text-lg">Hey, I'm Renie 👋</h1>
