@@ -20,10 +20,6 @@ function SiteNav({ scrollProgress = 1 }: SiteNavProps) {
     >
       <div className="brand">
         <div className="brand-text">
-          <div className="eyebrow-row">
-            <p className="eyebrow">Tahoma High School</p>
-            <span className="number">2029</span>
-          </div>
           <div className="title-row">
             <div className="logo-wrap">
               <img

@@ -30,16 +30,6 @@
   width: 100px;
   height: fit-content;
 
-  .eyebrow {
-    font-family: var(--sans);
-    font-size: 0.72rem;
-    font-weight: 600;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--accent);
-    margin-bottom: 0.25rem;
-  }
-
   @media (max-width: 1024px) {
     text-align: center;
   }
