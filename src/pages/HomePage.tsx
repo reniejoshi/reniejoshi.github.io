@@ -72,13 +72,7 @@ function HomePage() {
           <img src={heroImg} className="base" alt="Comp programming at DCMP" />
         </div>
         <div className="profile">
-          <h1>Renie Joshi</h1>
-          <p className="tagline">
-            I'm currently learning robotics programming in Java with Bear Metal
-            2046 and leading internal web dev projects. This portfolio documents
-            projects I've coded and collaborated on — from FRC robots to a ray
-            tracer.
-          </p>
+          <h1 className="profile-text">Hi, I'm Renie Joshi</h1>
         </div>
       </section>
 
@@ -87,7 +81,6 @@ function HomePage() {
           <h2 className="title" ref={experienceRef}>
             EXPERIENCE
           </h2>
-          <p className="subtitle">Work and activities I've been involved in.</p>
         </div>
 
         <div className="experience-container container">
@@ -142,7 +135,6 @@ function HomePage() {
           <h2 className="title" ref={projectsRef}>
             PROJECTS
           </h2>
-          <p className="subtitle">My coding journey, year by year.</p>
         </div>
 
         <div className="container">
