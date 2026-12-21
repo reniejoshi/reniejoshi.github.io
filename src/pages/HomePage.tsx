@@ -142,14 +142,28 @@ function HomePage() {
           </h2>
         </div>
 
-        <div>
-          <div className="experience-card">
-            <h3>FIRST Robotics Competition — Bear Metal 2046</h3>
-            <p className="experience-role">Programming Lead</p>
-            <p className="experience-meta">
-              September 2025 - Present · Maple Valley, WA
-            </p>
+        <div className="w-[80%]">
+          <div className="experience-row">
+            <h3 className="text-2xl">Team 2046</h3>
+            <a
+              href="https://tahomarobotics.org/"
+              target="_blank"
+              rel="noreferrer"
+              className="border-b"
+            >
+              tahomarobotics.org
+            </a>
           </div>
+          <div className="experience-row mt-2">
+            <p>Programming Lead</p>
+            <p>September 2025 - present</p>
+          </div>
+          <p className="mt-3 text-left">
+            I co-lead the programming subteam for my high school's FRC robotics
+            team. Alongside building autonomous routines and vision systems, I
+            help manage our competition robot codebase, mentor newer
+            programmers, and troubleshoot issues in the pits.
+          </p>
         </div>
       </section>
 
