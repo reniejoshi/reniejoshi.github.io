@@ -53,7 +53,7 @@
 
 .view-code-container p {
   border-bottom: 1.5px solid white;
-  transition: transform 0.2 ease;
+  transition: transform 0.3s ease;
 }
 
 .project-card:hover .view-code-container p {
