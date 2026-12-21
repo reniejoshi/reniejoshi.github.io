@@ -8,7 +8,6 @@
 - Improve hero content
     - Add description to paragraph
 - Improve section UI
-    - Center section titles
 - Improve projects content
     - Remove timeline
     - Research alternative layouts

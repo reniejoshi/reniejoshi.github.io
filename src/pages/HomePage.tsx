@@ -80,53 +80,17 @@ function HomePage() {
       <section className="section">
         <div className="header">
           <h2 className="title" ref={experienceRef} id="experience">
-            EXPERIENCE
+            Experience
           </h2>
         </div>
 
-        <div className="experience-container container">
+        <div>
           <div className="experience-card">
             <h3>FIRST Robotics Competition — Bear Metal 2046</h3>
-            <p className="experience-role">
-              Programming Lead · Backup Drive Coach
-            </p>
+            <p className="experience-role">Programming Lead</p>
             <p className="experience-meta">
               September 2025 - Present · Maple Valley, WA
             </p>
-            <ul className="experience-list">
-              <li>
-                Participated in a 4-year robotics program that inspired pursuit
-                of engineering as a career.
-              </li>
-              <li>
-                Progressed from a technical robot programming role to project
-                management and team leadership.
-              </li>
-              <li>
-                Led internal web development projects for a team website and
-                documentation for sustainability.
-              </li>
-              <li>
-                Won 4 competitions including a worlds divisional win and
-                competed on the Einstein field in 2026.
-              </li>
-            </ul>
-          </div>
-
-          <div className="experience-card">
-            <h3>Bear Metal Summer Camps</h3>
-            <p className="experience-role">Volunteer · Camp Counselor</p>
-            <p className="experience-meta">July 2026</p>
-            <ul className="experience-list">
-              <li>
-                Volunteered for middle school and elementry VEX robotics summer
-                camps.
-              </li>
-              <li>
-                Gained job experience as a camp counselor at Game Maker's Coding
-                Camp.
-              </li>
-            </ul>
           </div>
         </div>
       </section>
@@ -134,7 +98,7 @@ function HomePage() {
       <section className="section">
         <div className="header">
           <h2 className="title" ref={projectsRef} id="projects">
-            PROJECTS
+            Projects
           </h2>
         </div>
 
