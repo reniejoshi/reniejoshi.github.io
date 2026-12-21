@@ -84,6 +84,10 @@
   color: var(--text-h);
 }
 
+.section .title {
+  font-size: 3rem;
+}
+
 .title-accent-bar {
   display: inline-block;
   width: 4px;
@@ -127,15 +131,15 @@
 }
 
 .project-cards-container {
-  animation: fadeInUp 2s ease-out forwards;
+  animation: fadeInUp ease-out both;
   animation-timeline: view();
-  animation-range: entry 0% cover 35%;
+  animation-range: entry 20% cover 55%;
 }
 
 @keyframes fadeInUp {
   from {
-    opacity: 0;
-    transform: translateY(60px);
+    opacity: 0.2;
+    transform: translateY(80px);
   }
 
   to {

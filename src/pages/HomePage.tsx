@@ -2,6 +2,7 @@ import { annotate } from 'rough-notation'
 import Footer from '../components/Footer'
 
 import heroImg from '../assets/hero.jpg'
+import typingGameImg from '../assets/projects/typing-game.png'
 import './HomePage.css'
 
 import { useEffect, useRef } from 'react'
@@ -13,16 +14,19 @@ const projects = [
   {
     title: 'Project Uno',
     description: 'bla bla bla',
+    image: typingGameImg,
     repoUrl: 'idk',
   },
   {
     title: 'Project Dos',
     description: 'bla bla bla',
+    image: typingGameImg,
     repoUrl: 'idk',
   },
   {
     title: 'Project Tres',
     description: 'bla bla bla',
+    image: typingGameImg,
     repoUrl: 'idk',
   },
 ]
@@ -112,7 +116,7 @@ function HomePage() {
       <section className="section">
         <div className="header">
           <h2 className="title" ref={projectsRef} id="projects">
-            Projects 🤔
+            Projects
           </h2>
         </div>
 
@@ -121,6 +125,7 @@ function HomePage() {
             <ProjectCard
               title={project.title}
               description={project.description}
+              image={project.image}
               repoUrl={project.repoUrl}
             />
           ))}

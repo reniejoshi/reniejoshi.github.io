@@ -4,12 +4,19 @@ import './ProjectCard.css'
 interface ProjectCardProps {
   title: string
   description: string
+  image: string
   repoUrl: string
 }
 
-function ProjectCard({ title, description, repoUrl }: ProjectCardProps) {
+function ProjectCard({ title, description, image, repoUrl }: ProjectCardProps) {
   return (
     <div className="project-card">
+      <img
+        src={image}
+        alt="project image"
+        draggable={false}
+        onContextMenu={(event) => event.preventDefault()}
+      />
       <h3>{title}</h3>
       <p>{description}</p>
       <a
