@@ -8,6 +8,7 @@ import './HomePage.css'
 import { useEffect, useRef } from 'react'
 import type { RoughAnnotation } from 'rough-notation/lib/model'
 
+import ProfileButton from '../components/ProfileButton'
 import ProjectCard from '../components/ProjectCard'
 
 const projects = [
@@ -28,6 +29,17 @@ const projects = [
     description: 'bla bla bla',
     image: typingGameImg,
     repoUrl: 'idk',
+  },
+]
+
+const profileButtons = [
+  {
+    label: 'Email',
+    link: 'mailto:reniej.2046@gmail.com',
+  },
+  {
+    label: 'GitHub',
+    link: 'https://github.com/reniejoshi',
   },
 ]
 
@@ -90,10 +102,20 @@ function HomePage() {
           />
         </div>
         <div className="profile">
-          <h1 className="profile-text text-lg">Hey, I'm Renie 👋</h1>
+          <h1 className="profile-text text-lg">
+            Hey, I'm <span className="profile-name">Renie</span> 👋
+          </h1>
           <p className="profile-text text-xl">
             Robotics Software Lead — FRC 2046
           </p>
+          <div className="profile-buttons-container">
+            {profileButtons.map((profileButton) => (
+              <ProfileButton
+                label={profileButton.label}
+                link={profileButton.link}
+              />
+            ))}
+          </div>
         </div>
       </section>
 
