@@ -69,7 +69,7 @@ function HomePage() {
     <div className="page">
       <section id="hero">
         <div className="hero">
-          <img src={heroImg} className="base" alt="Comp programming at DCMP" />
+          <img src={heroImg} className="image" alt="Comp programming at DCMP" />
         </div>
         <div className="profile">
           <h1 className="profile-text">Hi, I'm Renie Joshi</h1>
