@@ -79,7 +79,7 @@ function HomePage() {
 
       <section className="section">
         <div className="header">
-          <h2 className="title" ref={experienceRef}>
+          <h2 className="title" ref={experienceRef} id="experience">
             EXPERIENCE
           </h2>
         </div>
@@ -133,7 +133,7 @@ function HomePage() {
 
       <section className="section">
         <div className="header">
-          <h2 className="title" ref={projectsRef}>
+          <h2 className="title" ref={projectsRef} id="projects">
             PROJECTS
           </h2>
         </div>
