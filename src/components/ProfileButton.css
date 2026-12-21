@@ -5,7 +5,7 @@
   text-align: center;
   background-color: var(--bg);
   color: white;
-  border: 2px solid var(--accent);
+  border: 1.5px solid var(--accent);
   border-radius: 10px;
   transition:
     background-color 0.7s ease forwards,
@@ -14,5 +14,5 @@
 
 .profile-button:hover {
   background-color: var(--accent);
-  color: black;
+  color: var(--bg);
 }
