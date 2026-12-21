@@ -7,7 +7,25 @@ import './HomePage.css'
 import { useEffect, useRef } from 'react'
 import type { RoughAnnotation } from 'rough-notation/lib/model'
 
-import { FaArrowRightLong } from 'react-icons/fa6'
+import ProjectCard from '../components/ProjectCard'
+
+const projects = [
+  {
+    title: 'Project Uno',
+    description: 'bla bla bla',
+    repoUrl: 'idk',
+  },
+  {
+    title: 'Project Dos',
+    description: 'bla bla bla',
+    repoUrl: 'idk',
+  },
+  {
+    title: 'Project Tres',
+    description: 'bla bla bla',
+    repoUrl: 'idk',
+  },
+]
 
 function HomePage() {
   const experienceRef = useRef<HTMLHeadingElement>(null)
@@ -93,15 +111,13 @@ function HomePage() {
         </div>
 
         <div className="project-cards-container">
-          <div className="project-card">
-            Project!
-            <div className="view-code-container">
-              <p>View code</p>
-              <FaArrowRightLong />
-            </div>
-          </div>
-          <div className="project-card">Another project!!</div>
-          <div className="project-card">A third project!!!</div>
+          {projects.map((project) => (
+            <ProjectCard
+              title={project.title}
+              description={project.description}
+              repoUrl={project.repoUrl}
+            />
+          ))}
         </div>
       </section>
 
