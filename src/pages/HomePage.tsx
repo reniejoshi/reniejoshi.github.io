@@ -27,11 +27,11 @@ function HomePage() {
     if (!experienceRef.current || !projectsRef.current) return
 
     const experienceAnnotation = annotate(experienceRef.current, {
-      type: 'highlight',
+      type: 'underline',
       color: '#fff120',
     })
     const projectsAnnotation = annotate(projectsRef.current, {
-      type: 'highlight',
+      type: 'underline',
       color: '#fff120',
     })
 

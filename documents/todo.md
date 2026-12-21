@@ -9,7 +9,6 @@
     - Add description to paragraph
 - Improve section UI
     - Center section titles
-    - Change to underline annotation transition on section titles
 - Improve projects content
     - Remove timeline
     - Research alternative layouts
