@@ -7,10 +7,10 @@ function Footer() {
       <div className="mt-6 flex items-center justify-center gap-4 text-xs text-[var(--muted)] md:text-sm">
         <p>
           <a
-            href="mailto:rjoshi811@go.tahomasd.us"
+            href="mailto:reniej.2046@gmail.com"
             className="hover:text-[var(--text)]"
           >
-            rjoshi811@go.tahomasd.us
+            reniej.2046@gmail.com
           </a>
         </p>
         <p>|</p>
