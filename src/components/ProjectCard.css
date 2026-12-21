@@ -27,7 +27,7 @@
   margin-top: 40px;
 }
 
-.project-card p {
+.project-card .description {
   margin-top: 50px;
   font-size: 25px;
 }
@@ -71,5 +71,5 @@
 }
 
 .project-card:hover .view-code-container p {
-  border-bottom: none;
+  border-bottom-color: transparent;
 }

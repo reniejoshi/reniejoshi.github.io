@@ -3,7 +3,6 @@
 ## Bugs
 - Top nav bar does not have scroll functionality
 - Hero content is not centered
-- View code text and icon are not on the same line
 
 ## Features
 - Improve hero content

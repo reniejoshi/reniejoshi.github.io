@@ -18,7 +18,7 @@ function ProjectCard({ title, description, image, repoUrl }: ProjectCardProps) {
         onContextMenu={(event) => event.preventDefault()}
       />
       <h3>{title}</h3>
-      <p>{description}</p>
+      <p className="description">{description}</p>
       <a
         href={repoUrl}
         className="view-code-container"
