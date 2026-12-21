@@ -1,13 +1,8 @@
 import { NavLink, useLocation } from 'react-router-dom'
 import logo from '../assets/logo.png'
 
-type SiteNavProps = {
-  scrollProgress?: number
-}
-
-function SiteNav({ scrollProgress = 1 }: SiteNavProps) {
+function SiteNav() {
   const { pathname, hash } = useLocation()
-  const visibility = Math.max(0, Math.min(scrollProgress, 1))
   const navLinks = [
     {
       key: 'home',
@@ -27,14 +22,7 @@ function SiteNav({ scrollProgress = 1 }: SiteNavProps) {
   ]
 
   return (
-    <header
-      className="nav"
-      style={{
-        opacity: visibility,
-        transform: `translateY(${(1 - visibility) * -16}px)`,
-        pointerEvents: visibility > 0.02 ? 'auto' : 'none',
-      }}
-    >
+    <header className="nav">
       <div className="brand">
         <div className="brand-text">
           <div className="title-row">
