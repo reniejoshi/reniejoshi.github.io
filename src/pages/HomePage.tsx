@@ -46,15 +46,21 @@ const profileButtons = [
 function HomePage() {
   const experienceRef = useRef<HTMLHeadingElement>(null)
   const projectsRef = useRef<HTMLHeadingElement>(null)
+  const nameRef = useRef<HTMLSpanElement>(null)
 
   useEffect(() => {
-    if (!experienceRef.current || !projectsRef.current) return
+    if (!experienceRef.current || !projectsRef.current || !nameRef.current)
+      return
 
     const experienceAnnotation = annotate(experienceRef.current, {
       type: 'underline',
       color: '#fff120',
     })
     const projectsAnnotation = annotate(projectsRef.current, {
+      type: 'underline',
+      color: '#fff120',
+    })
+    const nameAnnotation = annotate(nameRef.current, {
       type: 'underline',
       color: '#fff120',
     })
@@ -82,10 +88,16 @@ function HomePage() {
     observer.observe(experienceRef.current)
     observer.observe(projectsRef.current)
 
+    const nameTimer = setTimeout(() => {
+      nameAnnotation.show()
+    }, 400)
+
     return () => {
+      clearTimeout(nameTimer)
       observer.disconnect()
       experienceAnnotation.remove()
       projectsAnnotation.remove()
+      nameAnnotation.remove()
     }
   }, [])
 
@@ -103,7 +115,12 @@ function HomePage() {
         </div>
         <div className="profile">
           <h1 className="profile-text text-lg">
-            Hey, I'm <span className="profile-name">Renie</span> 👋
+            Hey, I'm
+            <span className="profile-name" ref={nameRef}>
+              {' '}
+              Renie
+            </span>{' '}
+            👋
           </h1>
           <p className="profile-text text-xl">
             Robotics Software Lead — FRC 2046
