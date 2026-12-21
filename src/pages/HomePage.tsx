@@ -84,7 +84,7 @@ function HomePage() {
           <img
             src={heroImg}
             className="image"
-            alt="Comp programming at DCMP"
+            alt="Girls Generation 2026 Drive Coach"
             draggable={false}
             onContextMenu={(event) => event.preventDefault()}
           />
