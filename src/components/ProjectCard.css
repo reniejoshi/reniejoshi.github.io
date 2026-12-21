@@ -41,7 +41,7 @@
 }
 
 .project-card:hover {
-  box-shadow: 5px 5px 10px var(--accent);
+  box-shadow: 7px 7px 10px -6px var(--accent);
   transform: translate(-3px, -3px);
 }
 
