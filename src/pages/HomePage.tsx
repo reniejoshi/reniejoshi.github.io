@@ -159,10 +159,18 @@ function HomePage() {
             <p>September 2025 - present</p>
           </div>
           <p className="mt-3 text-left">
-            I co-lead the programming subteam for my high school's FRC robotics
-            team. Alongside building autonomous routines and vision systems, I
-            help manage our competition robot codebase, mentor newer
-            programmers, and troubleshoot issues in the pits.
+            I co-lead the programming subteam for my high school's&nbsp;
+            <a
+              href="https://www.firstinspires.org/programs/frc/"
+              target="_blank"
+              rel="noreferrer"
+              className="border-b"
+            >
+              FRC robotics
+            </a>
+            &nbsp;team, Bear Metal. Alongside building autonomous routines and
+            vision systems, I help manage our competition robot codebase, mentor
+            newer programmers, and troubleshoot issues in the pits.
           </p>
         </div>
       </section>
