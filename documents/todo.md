@@ -10,6 +10,9 @@
 
 ## Features
 - Add fade in up transition to profile buttons
+- Add mobile compatability
+
+![Mobile demo](mobile-demo.png)
 
 ## Quality of Life
 - Rename classes e.g. 'btn'
